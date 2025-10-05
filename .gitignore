@@ -1,0 +1,15 @@
+# Файлы с секретами
+.env
+*.env.local
+config_local.py
+
+# Питон
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+
+# Логи
+*.log
